@@ -35,4 +35,4 @@ Payment infrastructure, backend reliability, security engineering, infrastructur
 
 ## Links
 
-[Portfolio](https://kevinroymaglaqui.is-a.dev) · [LinkedIn](https://www.linkedin.com/in/kevin-roy-maglaqui/) · [Bean Enterprise Solutions](https://bean.enterprises/)
+[Portfolio](https://kevinroymaglaqui.is-a.dev) · [LinkedIn](https://www.linkedin.com/in/kevin-roy-maglaqui-1664352b7/) · [Bean Enterprise Solutions](https://bean.enterprises/)

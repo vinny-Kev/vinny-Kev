@@ -1,151 +1,38 @@
 # Kevin Roy Maglaqui
 
-### Software Engineer · Backend · Infrastructure · DevOps
+Backend engineer in fintech. I build payment and business systems where correctness matters: idempotent APIs, transaction safety, audit trails and multi-tenant access control. Outside my day job I build and run my own products under [Bean Enterprise Solutions](https://bean.enterprises/).
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,js,ts,nodejs,postgres,mongodb,redis,linux,docker,git,github,gradle,idea,proxmox&perline=8" />
-</p>
+## Featured work
 
----
+**[reliable-ledger](https://github.com/vinny-Kev/reliable-ledger)**: a reference payment ledger in Express 5 and PostgreSQL.
+- Idempotent transfers, ordered row locking, an append-only audit log and a transactional outbox.
+- Each guarantee has a test against a real database, for example 20 concurrent duplicate requests producing exactly one transfer.
+- CI runs on every push, and four ADRs explain the design decisions.
 
-## ⚡ Engineering Snapshot
+**[claude-harness](https://github.com/vinny-Kev/claude-harness)**: skills and validators for Claude Code that keep agents inside architectural boundaries and harden request/response paths. Two of five planned phases are built, and CI checks the specs on every push.
 
-|                       |                                              |
-| --------------------- | -------------------------------------------- |
-| 💼 **Role**           | Software Engineer                            |
-| 🏢 **Industry**       | Fintech                                      |
-| 🎓 **Degree**         | BS Information Technology                    |
-| ☕ **Primary JVM**     | Java · Kotlin                                |
-| 🛠️ **Backend**       | Node.js · REST APIs · Enterprise Systems     |
-| 🗄️ **Databases**     | PostgreSQL · MongoDB · Redis                 |
-| 🐧 **Infrastructure** | Linux · Docker · Proxmox                     |
-| 🔧 **DevOps**         | Git · CI/CD · VPN · Server Administration    |
-| 🔐 **Security**       | Sessions · RBAC · Validation · Audit Logging |
+**[Cold Friend, Come In.](https://github.com/vinny-Kev/Cold-Friend-Come-In.)**: a first-person winter survival game in Java 21 and jMonkeyEngine. It builds with warnings treated as errors and has unit tests. It's early: a procedurally generated world you can explore, with no survival gameplay yet.
 
----
+**[learning-bundle](https://github.com/vinny-Kev/learning-bundle)**: earlier practice projects in Java, Rust, PHP/Laravel and TypeScript.
 
-## 📊 GitHub
+## Products I'm building
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vinny-Kev&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinny-Kev&layout=compact&hide_border=true&theme=transparent" />
-</p>
+These are commercial, so their code is private. Each lists its real stage. Product pages are at [bean.enterprises](https://bean.enterprises/), and code is available for technical review on request.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vinny-Kev&theme=transparent&hide_border=true" />
-</p>
+- **Bean EMS** (in development, live pilot with sample data): a multi-tenant operations platform with inventory, expenses, tickets, connected store apps and an append-only audit log. Node.js, Express 5, PostgreSQL.
+- **Clementine BOS** (pre-release): point of sale, stock and sales records for neighbourhood stores. It's an Android cashier app, a Spring Boot API with Flyway migrations, and a read-only Python owner dashboard. Kotlin, Java, Python, with CI across all three.
+- **NEXUS**: a local-first command center for coding agents (discovery, tasks, shared memory, dev-server supervision). Node.js, React, Electron.
 
----
+## Stack
 
-## 🧰 Core Stack
+**Daily:** Java (Spring Boot), Kotlin (Android), Node.js (Express), PostgreSQL, Python (FastAPI), TypeScript and React
 
-<p align="center">
+**Infrastructure:** Linux, Docker, GitHub Actions
 
-|    Backend   |      Data     | Infrastructure |
-| :----------: | :-----------: | :------------: |
-|    ☕ Java    | 🐘 PostgreSQL |    🐧 Linux    |
-|   🟣 Kotlin  |   🍃 MongoDB  |    🐳 Docker   |
-|  🟢 Node.js  |    🔴 Redis   |   🖥️ Proxmox  |
-| 🌐 REST APIs |               |  🔐 WireGuard  |
+## Interests
 
-</p>
+Payment infrastructure, backend reliability, security engineering, infrastructure, developer tooling.
 
----
+## Links
 
-## 📈 Engineering Focus
-
-```text
-Backend Engineering       ████████████████████
-Java / JVM                ████████████████████
-DevOps / Infrastructure   ███████████████████░
-Linux / Networking        ██████████████████░░
-Database Engineering      ██████████████████░░
-System Design             ████████████████░░░░
-Security Engineering      ████████████████░░░░
-Frontend                  ███████████░░░░░░░░░
-```
-
----
-
-## 🏗️ What I'm Building
-
-### `bean`
-
-Enterprise management system
-
-`Node.js` · `PostgreSQL` · `RBAC` · `Sessions` · `Audit Logs` · `REST`
-
-**Architecture**
-
-```text
-Client
-  ↓
-HTTP-only Session
-  ↓
-Authentication
-  ↓
-Middleware
-  ↓
-Validation
-  ↓
-Service Layer
-  ↓
-PostgreSQL
-  ↓
-Audit Trail
-```
-
-Built around reusable middleware, explicit API contracts, database-backed sessions, role-based access control, and auditability.
-
----
-
-## 🔐 Engineering Principles
-
-```text
-Reusable > Repeated
-Explicit  > Magic
-Validated > Trusted
-Audited   > Assumed
-```
-
-## 🧠 About the Commit Count
-
-> **“Damn, not that many commits.”**
-
-Yeah. That's intentional.
-
-I don't commit just to make the graph green.
-
-I **review it → study it → build it → test it → break it → fix it → ship it.**
-
-No rushed commits. No copy-paste slop. No *“it works on my machine”* engineering.
-
-I care more about **understanding what I ship** than how often I ship it.
-
-**Less noise. More competence.**
-
-`Understand → Build → Test → Refine → Ship`
-
----
-
-## 🌎
-
-<p align="center">
-
-<a href="https://kevinroymaglaqui.is-a.dev">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://github.com/vinny-Kev">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/kevin-roy-maglaqui/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
-
-<p align="center">
-  <sub>Build → Break → Understand → Improve</sub>
-</p>
+[Portfolio](https://kevinroymaglaqui.is-a.dev) · [LinkedIn](https://www.linkedin.com/in/kevin-roy-maglaqui/) · [Bean Enterprise Solutions](https://bean.enterprises/)

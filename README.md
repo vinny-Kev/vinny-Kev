@@ -9,7 +9,7 @@ Backend engineer in fintech. I build payment and business systems where correctn
 - Each guarantee has a test against a real database, for example 20 concurrent duplicate requests producing exactly one transfer.
 - CI runs on every push, and four ADRs explain the design decisions.
 
-**[claude-harness](https://github.com/vinny-Kev/claude-harness)**: skills and validators for Claude Code that keep agents inside architectural boundaries and harden request/response paths. Two of five planned phases are built, and CI checks the specs on every push.
+**[claude-harness](https://github.com/vinny-Kev/claude-harness)**: skills, commands and hooks for Claude Code that keep agents disciplined. All five planned phases are built: architecture enforcement, request/response hardening, a `/switch` session handoff, Project Dam milestones and a QA report generator, plus a debug protocol. CI runs the validators and tests on every push.
 
 **[Cold Friend, Come In.](https://github.com/vinny-Kev/Cold-Friend-Come-In.)**: a first-person winter survival game in Java 21 and jMonkeyEngine. It builds with warnings treated as errors and has unit tests. It's early: a procedurally generated world you can explore, with no survival gameplay yet.
 
